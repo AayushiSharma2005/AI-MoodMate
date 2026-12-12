@@ -1,0 +1,14 @@
+venv/
+DLLs/
+Doc/
+etc/
+include/
+Lib/
+libs/
+Scripts/
+share/
+tcl/
+Tools/
+__pycache__/
+*.dll
+*.exe

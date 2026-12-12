@@ -1,5 +1,9 @@
 fastapi
 uvicorn
+python-multipart
+streamlit
+altair
+requests
 torch
 torchvision
 transformers
